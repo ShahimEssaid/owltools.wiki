@@ -1,0 +1,70 @@
+<!-- No auto-Table of Contents support! -->
+
+# Introduction
+
+This page documents two methods of installing owltools
+
+There are two options to install the command-line version of OWLTools:
+
+  1. Building from Source
+  1. Downloading jars
+
+# Getting OWLTools
+
+## Building from Source
+
+See also: http://owltools.googlecode.com/svn/trunk/README.txt
+
+Requirements:
+
+ - SVN client
+ - Maven
+
+The command line version should be obtained from the svn repository of this site. Click on the "source" link at the top of this page and follow the instructions for checking out owltools.
+
+Change into the owltools directory and type the following:
+
+```
+cd owltools/OWLTools-Parent
+mvn clean package
+```
+
+This will trigger a complete maven build of all OWLTools projects and generate the required jars for execution. For more details on maven see MavenHowTo.
+
+A faster Maven build can be performed by skipping the Maven tests, and skipping the generation of Javadoc and source attachments. This type of build is useful after a successful initial installation to keep up with SVN updates without doing a full build as described above. The command for this type of build is:
+
+```
+mvn -DskipTests=true -Dmaven.javadoc.skip=true -Dsource.skip=true clean package
+```
+
+You should now be able to run the wrapper script in the bin directory. For help:
+
+```
+./owltools/OWLTools-Runner/bin/owltools -h
+```
+
+You may want to add this to your $PATH
+
+## Downloading the jar and script
+
+This option uses a pre-built JAR and script-wrapper instead of building owltools from the Java source. The JAR is built as part of the continuous building and test of the OWLTools project on a Jenkins server.
+
+Go to http://build.berkeleybop.org/userContent/owltools/
+
+Download:
+
+ - [owltools](http://build.berkeleybop.org/userContent/owltools/owltools) (wrapper shell script)
+ - [owltools-runner-all.jar](http://build.berkeleybop.org/userContent/owltools/owltools-runner-all.jar) (jar)
+
+These should be placed in the same directory. E.g ~/bin/
+
+If you add this to your PATH, you can run owltools on the command line:
+
+```
+owltools -h
+```
+
+# Using OWLTools on the command line
+
+Once you have the owltools script in your PATH, 
+see CommandLineExamples for examples.
