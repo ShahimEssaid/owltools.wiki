@@ -18,7 +18,7 @@ GO is a DAG, not a tree. This means that there is often more than one path from 
 
 A hypothetical example blue circles show terms in the GO slim, and yellow circles show terms in the full ontology. The full ontology subsumes the slim, so the blue terms are also in the ontology.
 
-![image][https://raw.githubusercontent.com/owlcollab/owltools/master/docs/images/map2slim.gif]
+![image](https://raw.githubusercontent.com/owlcollab/owltools/master/docs/images/map2slim.gif)
 
 
 ```
