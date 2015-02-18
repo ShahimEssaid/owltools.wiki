@@ -12,7 +12,6 @@ See:
 
 # Uses
 
- - [Neurodegenerative Phenotype Knowledge Base](http://berkeleybop.org/pkb)
  - [MouseFinder](http://wwwdev.ebi.ac.uk/panda-srv/mousefinder/mousefinder.php)
  - [Monarch Initiative](http://www.monarchinitiative.org)
 
