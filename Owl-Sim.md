@@ -2,7 +2,7 @@
 
 The OWLSim package provides the ability to do a number of standard semantic similarity methods and includes novel methods for combining these with dynamic selection of anonymous grouping classes.
 
-[# Details
+# Details
 
 # Running from command line
 
