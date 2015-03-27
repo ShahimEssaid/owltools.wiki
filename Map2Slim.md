@@ -11,7 +11,7 @@ The association file format is described here:
 http://www.geneontology.org/GO.annotation.shtml#file
 
 
-# Details
+# Background
 
 GO is a DAG, not a tree. This means that there is often more than one path from a GO term up to the root Gene_Ontology node; the path may intersect multiple terms in the slim ontology - which means that one annotation can map to multiple slim terms!
 
@@ -44,4 +44,37 @@ to map any one term in the full ontology: find all valid paths through to the ro
 
 for each path, take the first slim term encountered in the path
 
-discard any redundant slim terms in this set ie slim terms subsumed by other slim terms in the set
+discard any redundant slim terms in this set i.e. slim terms subsumed by other slim terms in the set
+
+# Using OwlTools Command-line
+
+Owltools provides a dedicated option for map2slim (`--map2slim`). The general workflow is as follows:
+ 1. **Load the ontology**
+
+    Owltools can load local ontology files or PURLs.
+ 1. **Load the GAF**
+
+    Owltools expects Gene Annotations Files (GAFs) as local files, use: `--gaf FILE`
+ 1. **Select subset**
+
+    There are two options to define the relevant subset:
+     - use existing subset: `--subset NAME`
+
+     OR
+
+     - use custom set of identifiers `--idfile FILE`
+
+       The id file is expected to contain a single identifier per line
+ 1. **Save modified GAF**
+
+    Set the output file for the mapped annotations using `--write-gaf FILE`
+
+Example command lines:
+* using a custom slim from an id file:
+```
+ owltools go.obo --gaf annotations.gaf --map2slim --idfile slim.terms --write-gaf annotations.mapped.gaf
+```
+* using an existing slim
+```
+ owltools go.obo --gaf annotations.gaf --map2slim --subset goslim_pombe --write-gaf annotations.mapped.gaf
+```
