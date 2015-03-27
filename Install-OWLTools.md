@@ -6,8 +6,8 @@ This page documents two methods of installing owltools
 
 There are two options to install the command-line version of OWLTools:
 
-  1. Building from Source
-  1. Downloading jars
+  1. Building from Source (the hard way)
+  1. Downloading jars (the easy way)
 
 # Getting OWLTools
 
