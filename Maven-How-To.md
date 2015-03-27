@@ -61,7 +61,7 @@ So if you did something on the command-line, you need to update the project (F5)
 
 ### Command-line
 
-The recommended command-line version is 3.0.x, where x is the latest minor release. Follow the instructions on the maven page to install it [here](http://maven.apache.org/download.html#Installation).
+The recommended command-line version is 3.x, where x is the latest release. Follow the instructions on the maven page to install it [here](http://maven.apache.org/download.html#Installation).
 
 The goal is to run the {{{mvn}}} command in any (project)-folder.
 
@@ -70,7 +70,7 @@ Remark: Although Eclipse does not need a command-line version, it is recommended
 ### Eclipse
 
 The recommended maven plugin is [m2e](http://www.eclipse.org/m2e/).
-This plugin for Eclipse requires Eclipse 3.6 or later. The recommended version is Eclipse 3.7.x (where x is the latest maintenance release number).
+This plugin for Eclipse requires Eclipse 3.6 or later.
 
 ### = Eclipse 3.6 (Helios) =
 
@@ -78,6 +78,6 @@ Installation via its eclipse update site: http://download.eclipse.org/technology
 
 Please do not use the out-dated versions (i.e. m2eclipse) from sonatype or similar. The required version for m2e is 1.0.0 or later. You need to un-install all older versions.
 
-### = Eclipse 3.7 (Indigo) =
+### = Eclipse 3.7 (Indigo) and Later =
 
-In Eclipse 3.7 the plugin is pre-installed with the release.
+Since Eclipse 3.7 the plugin is pre-installed with the release.
