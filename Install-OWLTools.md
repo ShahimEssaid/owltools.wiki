@@ -65,5 +65,4 @@ owltools -h
 
 # Using OWLTools on the command line
 
-Once you have the owltools script in your PATH, 
-see [wiki page](https://github.com/owlcollab/owltools/wiki/Command-Line-Examples) for examples.
+Once you have the owltools script in your PATH, you may begin using them on the command line. See the [wiki page](https://github.com/owlcollab/owltools/wiki/Command-Line-Examples) for examples.
