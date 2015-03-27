@@ -13,15 +13,14 @@ There are two options to install the command-line version of OWLTools:
 
 ## Building from Source
 
-See also: http://owltools.googlecode.com/svn/trunk/README.txt
+See also: [README.txt](https://raw.githubusercontent.com/owlcollab/owltools/master/README.txt)
 
 Requirements:
 
- - SVN client
+ - Git client
  - Maven
 
-The command line version should be obtained from the svn repository of this site. Click on the "source" link at the top of this page and follow the instructions for checking out owltools.
-
+The command line version should be obtained from the Github repository of this site. Clone the owltools git repository onto your machine.
 Change into the owltools directory and type the following:
 
 ```
@@ -29,9 +28,9 @@ cd owltools/OWLTools-Parent
 mvn clean package
 ```
 
-This will trigger a complete maven build of all OWLTools projects and generate the required jars for execution. For more details on maven see MavenHowTo.
+This will trigger a complete maven build of all OWLTools projects and generate the required jars for execution. For more details on maven see [Maven How To](https://github.com/owlcollab/owltools/wiki/Maven-How-To).
 
-A faster Maven build can be performed by skipping the Maven tests, and skipping the generation of Javadoc and source attachments. This type of build is useful after a successful initial installation to keep up with SVN updates without doing a full build as described above. The command for this type of build is:
+A faster Maven build can be performed by skipping the Maven tests, and skipping the generation of Javadoc and source attachments. This type of build is useful after a successful initial installation to keep up with Git changes without doing a full build as described above. The command for this type of build is:
 
 ```
 mvn -DskipTests=true -Dmaven.javadoc.skip=true -Dsource.skip=true clean package
@@ -67,4 +66,4 @@ owltools -h
 # Using OWLTools on the command line
 
 Once you have the owltools script in your PATH, 
-see CommandLineExamples for examples.
+see [wiki page](https://github.com/owlcollab/owltools/wiki/Command-Line-Examples) for examples.
