@@ -46,15 +46,15 @@ The algorithm used is:
 
 * discard any redundant slim terms in this set i.e. slim terms subsumed by other slim terms in the set
 
-# Using OwlTools Command-line
+# Using OWLTools Command-line
 
-Owltools provides a dedicated option for map2slim (`--map2slim`). The general workflow is as follows:
+OWLTools provides a dedicated option for map2slim (`--map2slim`). The general workflow is as follows:
  1. **Load the ontology**
 
-    Owltools can load local ontology files or PURLs.
+    OWLTools can load local ontology files or PURLs.
  1. **Load the GAF**
 
-    Owltools expects Gene Annotations Files (GAFs) as local files, use: `--gaf FILE`
+    OWLTools expects Gene Annotations Files (GAFs) as local files, use: `--gaf FILE`
  1. **Select subset**
 
     There are two options to define the relevant subset:
@@ -78,3 +78,5 @@ Example command lines:
 ```
  owltools go.obo --gaf annotations.gaf --map2slim --subset goslim_pombe --write-gaf annotations.mapped.gaf
 ```
+
+Information about getting and using OWLTools can be found at https://github.com/owlcollab/owltools/wiki/Install-OWLTools
