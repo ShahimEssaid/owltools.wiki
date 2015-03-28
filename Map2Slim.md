@@ -8,7 +8,7 @@ The script can be used to either create a new gene association file, which conta
 
 The association file format is described here:
 
-http://www.geneontology.org/GO.annotation.shtml#file
+http://geneontology.org/page/go-annotation-file-formats
 
 
 # Background
