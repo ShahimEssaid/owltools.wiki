@@ -79,4 +79,4 @@ Example command lines:
  owltools go.obo --gaf annotations.gaf --map2slim --subset goslim_pombe --write-gaf annotations.mapped.gaf
 ```
 
-Information about getting and using OWLTools can be found at https://github.com/owlcollab/owltools/wiki/Install-OWLTools
+General information about getting and using OWLTools can be found at https://github.com/owlcollab/owltools/wiki/Install-OWLTools
