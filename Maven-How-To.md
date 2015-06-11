@@ -51,7 +51,7 @@ For more details see the maven documentation.
 
 In general Maven is an additional project nature in Eclipse. Once activated, the plugin creates a container, which has all the dependencies. The nice part is that the plugin allows workspace resolution, meaning the project is the dependency instead of a fixed jar.
 
-### = Combine Eclipse and Command-Line =
+### Combine Eclipse and Command-Line
 
 In general Eclipse assumes: it is the only one compiling and updating resources. 
 So if you did something on the command-line, you need to update the project (F5) and "Project > clean" in Eclipse. Otherwise, there might be some !ClassNotFoundExceptions and other strange things, while using Eclipse.
@@ -72,12 +72,12 @@ Remark: Although Eclipse does not need a command-line version, it is recommended
 The recommended maven plugin is [m2e](http://www.eclipse.org/m2e/).
 This plugin for Eclipse requires Eclipse 3.6 or later.
 
-### = Eclipse 3.6 (Helios) =
+### Eclipse 3.6 (Helios)
 
 Installation via its eclipse update site: http://download.eclipse.org/technology/m2e/releases
 
 Please do not use the out-dated versions (i.e. m2eclipse) from sonatype or similar. The required version for m2e is 1.0.0 or later. You need to un-install all older versions.
 
-### = Eclipse 3.7 (Indigo) and Later =
+### Eclipse 3.7 (Indigo) and Later
 
 Since Eclipse 3.7 the plugin is pre-installed with the release.
