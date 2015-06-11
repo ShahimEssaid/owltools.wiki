@@ -41,7 +41,10 @@ Oort will give you a somewhat mysterious message like "cpp1 is unsatisfiable". T
 In future Oort will have more detailed explanation messages. For now the best solution is to load the "merged.owl" file in Protege, invoke Hermit, find the unsatisfiable gene under "Nothing" and click on the "?" to get an explanation.
 
 You should see something like:
-[http://owltools.googlecode.com/svn/trunk/docs/ontologyrelease/images/oort-gaf-protege-unsat.jpg](http://owltools.googlecode.com/svn/trunk/docs/ontologyrelease/images/oort-gaf-adv.jpg])
+
+![](http://owlcollab.github.io/owltools/docs/ontologyrelease/images/oort-gaf-protege-unsat.jpg)
+
+![](http://owlcollab.github.io/owltools/docs/ontologyrelease/images/oort-gaf-adv.jpg)
 
 # Future
 
