@@ -19,7 +19,7 @@ The API-Javadoc can be found here: http://owlcollab.github.io/owltools/api/
  - [Applications using OWLTools](OWLTools-Applications)
  - [Mailing list and help](OWLTools-Mail-List)
 
-#OORT
+#Obo-Ontology-Release-Tool (OORT)
  - [Introduction to Oort](Oort-Intro)
  - [Downloads and installation](Oort-Downloads)
  - [GUI Documentation](OBO-Release-ManagerGUI-Documentation)
