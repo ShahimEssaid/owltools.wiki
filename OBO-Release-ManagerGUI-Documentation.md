@@ -16,10 +16,6 @@ The tool also takes care of adding versioning metadata.
 
 In the future it will provide other tasks such as *modularization*
 
-# Installation
-
-TODO
-
 # Documentation
 
 The application is organized into three tabs (Input/Output, Advanced, Logs) and the '**Make Release**'-Button.
