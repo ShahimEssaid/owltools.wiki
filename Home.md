@@ -5,7 +5,7 @@ The Javadoc can be found here: http://owlcollab.github.io/owltools/api/
 OORT
  - [Introduction to Oort](Oort-Intro)
  - [Downloads and installation](Oort-Downloads)
- - [GUI Documentation](OBOReleaseManagerGUIDocumentation)
+ - [GUI Documentation](OBO-Release-ManagerGUI-Documentation)
  - [Command Line Usage](Oort-Command-Line)
  - [Configuration Options](Oort-Options)
  - [Oort Debugging](Oort-Debugging)
@@ -15,7 +15,7 @@ OORT
  - Tips
   - [Release pipeline tips](Oort-Tips-Pipeline)
    - [Continuous integration](Oort-Continuous-Build)
-  - [Oort with OE/Protege](OortTipsOEAndProtege)
+  - [Oort with OE/Protege](Oort-TipsOE-And-Protege)
   - [Merging ext onts back in](Oort-Tips-Merging-Editors-Version)
  - Advanced
   - [Oort for gene associations](OortGA-Fs)
