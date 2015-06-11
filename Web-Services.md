@@ -53,7 +53,7 @@ Some services require use of a reasoner. The structural reasoner is selected as 
 
 ### reasoner subclasses
 
-### = by ID =
+#### by ID
 
   - http://localhost:9031/getSubClasses?id=GO:0005634
 
@@ -63,7 +63,7 @@ or
 
 (OBO assumed)
 
-### = class expression (with labels) =
+#### class expression (with labels)
 
 All parts of the head
 
@@ -94,7 +94,7 @@ SubClassOf(<http://purl.obolibrary.org/obo/CARO_0000005> <http://purl.obolibrary
 Parameters:
 
  - reasoner
- - direct [default is true](boolean,)
+ - direct default is true
 
 # Use in GO
 
@@ -132,5 +132,5 @@ Specific commands may return other json formats according to what is being retur
 
 # API Docs
 
- - [owltools.web](http://owltools.googlecode.com/svn/trunk/docs/api/owltools/web/package-summary.html)
- - [owltools.web.OWLHandler](http://owltools.googlecode.com/svn/trunk/docs/api/owltools/web/OWLHandler.html)
+ - [owltools.web](http://owlcollab.github.io/owltools/api/owltools/web/package-summary.html)
+ - [owltools.web.OWLHandler](http://owlcollab.github.io/owltools/api/owltools/web/OWLHandler.html)
