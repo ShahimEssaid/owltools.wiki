@@ -13,7 +13,7 @@ The API-Javadoc can be found here: http://owlcollab.github.io/owltools/api/
  - [OWLTools Web Services](Web-Services)
    - [Perl client](Web-Services-Perl-Client)
  - Misc
-   - [Rhino (javascript) client](OWLRhino)
+   - ~~Rhino (javascript) client~~ This has been superseded by https://github.com/cmungall/owl.js
    - [Ontology Visualization](Visualization)
    - [Import Chain Mirroring](Import-Chain-Mirroring)
  - [Applications using OWLTools](OWLTools-Applications)
