@@ -4,7 +4,7 @@
 
 To avoid terminological confusion, we draw a distinction between **superclasses** and **ancestors**. Sometimes in the OWL community "parents" and "ancestors" means the same as "direct subclass" and "subclass", but in the GO/bioinformatics community, parent/ancestor encompasses paths through the ontology graph over other relationships.
 
- - A is the **ancestor** of B if and only if A can be reached via a chain of zero or more OBO relationships. For a more formal definition that works for any OWL ontology, see [owltools.graph](http://owltools.googlecode.com/svn/trunk/docs/api/owltools/graph/package-summary.html)
+ - A is the **ancestor** of B if and only if A can be reached via a chain of zero or more OBO relationships. For a more formal definition that works for any OWL ontology, see [owltools.graph](http://owlcollab.github.io/owltools/api//owltools/graph/package-summary.html)
 
  - **subclass** means the same as *isa* in OBO ontologies. Generally, A **subclass** of B means *inferred* subclass, rather than direct.
 
@@ -37,14 +37,14 @@ owltools go-unclassified.obo --reasoner jcel --run-reasoner
 
 # API
 
-See the [owltools.graph.OWLGraphWrapper](http://owltools.googlecode.com/svn/trunk/docs/api/owltools/graph/OWLGraphWrapper.html) API docs for methods such as:
+See the [owltools.graph.OWLGraphWrapper](http://owlcollab.github.io/owltools/api/owltools/graph/OWLGraphWrapper.html) API docs for methods such as:
 
- - [getOutgoingEdgesClosure](http://owltools.googlecode.com/svn/trunk/docs/api/owltools/graph/OWLGraphWrapper.html#getOutgoingEdgesClosure%28org.semanticweb.owlapi.model.OWLObject%29)
- - [getAncestorsReflexive](http://owltools.googlecode.com/svn/trunk/docs/api/owltools/graph/OWLGraphWrapper.html#getAncestorsReflexive%28org.semanticweb.owlapi.model.OWLObject%29)
+ - [getOutgoingEdgesClosure](http://owlcollab.github.io/owltools/api/owltools/graph/OWLGraphWrapper.html#getOutgoingEdgesClosure%28org.semanticweb.owlapi.model.OWLObject%29)
+ - [getAncestorsReflexive](http://owlcollab.github.io/owltools/api/owltools/graph/OWLGraphWrapper.html#getAncestorsReflexive%28org.semanticweb.owlapi.model.OWLObject%29)
 
 # Common Ancestors
 
-For finding common ancestors or common superclasses, use the [owltools.sim]([http://owltools.googlecode.com/svn/trunk/docs/api/owltools/sim/package-summary.html) package. This has advanced capabilities for computing similarity between any two classes.
+For finding common ancestors or common superclasses, use the [owltools.sim]([http://owlcollab.github.io/owltools/api/owltools/sim/package-summary.html) package. This has advanced capabilities for computing similarity between any two classes.
 
 Simply finding common ancestors is easier:
 
