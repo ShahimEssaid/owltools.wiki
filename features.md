@@ -4,7 +4,7 @@
 
 This page describes some of the varied features of OWLTools. Some of these may eventually be split off into separate projects.
 
-For a complete and current list of sub-projects, see the [API docs](http://owltools.googlecode.com/svn/trunk/docs/api/index.html)
+For a complete and current list of sub-projects, see the [API docs](http://owlcollab.github.io/owltools/)
 
 ## Convenience Methods on top of the OWL API
 
@@ -16,7 +16,7 @@ Although OWLTools wraps the OWLAPI, many of the ontologies currently being used 
 
 See for example:
 
- - [OWLGraphWrapper.getSubsets()](http://owltools.googlecode.com/svn/trunk/docs/api/owltools/graph/OWLGraphWrapper.html#getSubset%28org.semanticweb.owlapi.model.OWLObject%29)
+ - [OWLGraphWrapper.getSubsets()](http://owlcollab.github.io/owltools/api/owltools/graph/OWLGraphWrapper.html#getSubset%28org.semanticweb.owlapi.model.OWLObject%29)
 
 All obo files are parsed using oboformat.jar, which is distributed with this project, but is also a separate standalone project:
 
@@ -24,7 +24,7 @@ All obo files are parsed using oboformat.jar, which is distributed with this pro
 
 OWLtools provides a fast way to perform graph operations the respect the semantics of the underlying OWL. For example, what classes are reachable from "heart valve", and what is the relationship?
 
- - [http://owltools.googlecode.com/svn/trunk/docs/api/owltools/graph/package-summary.html owltools.graph](http://code.google.com/p/oboformat])
+ - [http://owlcollab.github.io/owltools/api/owltools/graph/package-summary.html owltools.graph](http://code.google.com/p/oboformat])
 
 Examples:
 
@@ -34,7 +34,7 @@ Examples:
 
 Code kindly provided by Tony Sawford of QuickGO
 
- - [owltools.gfx](http://owltools.googlecode.com/svn/trunk/docs/api/owltools/gfx/package-summary.html)
+ - [owltools.gfx](hhttp://owlcollab.github.io/owltools/api/owltools/gfx/package-summary.html)
 
 ## SOLR Loading
 
@@ -62,7 +62,7 @@ It is possible to do advanced operations via chaining owltools operations on the
 See [[Command Line Examples]]
 
 
- - [owltools.cli](http://owltools.googlecode.com/svn/trunk/docs/api/owltools/cli/package-summary.html)
+ - [owltools.cli](http://owlcollab.github.io/owltools/api/owltools/cli/package-summary.html)
 
 
 ## Javascript Wrapper (PachyOwl)
@@ -74,10 +74,10 @@ owltools comes with a javascript library called PachyOwl
 The OwlSim package provides the ability to do a number of standard semantic similarity methods and includes novel methods for combining these with dynamic selection of anonymous grouping classes.
 
  - OwlSim
- - [owltools.sim2](http://owltools.googlecode.com/svn/trunk/docs/api/owltools/sim/package-summary.html) Java API Docs
+ - [owltools.sim2](http://owlcollab.github.io/owltools/api/owltools/sim/package-summary.html) Java API Docs
 
 ## Phenologs
 
 An implementation of the McGary et al approach, on top of the OWL API and using graph reasoning
 
- - [owltools.phenolog](http://owltools.googlecode.com/svn/trunk/docs/api/owltools/phenolog/package-summary.html)
+ - [owltools.phenolog](http://owlcollab.github.io/owltools/api/owltools/phenolog/package-summary.html)
