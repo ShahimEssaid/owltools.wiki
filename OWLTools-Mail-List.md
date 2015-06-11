@@ -9,4 +9,4 @@ The list is mirrored as a googlegroup. You can use either of the two:
 
 ## Tracker
 
-   - [Issues](http://code.google.com/p/owltools/issues/list)
+   - [Issues](https://github.com/owlcollab/owltools/issues)
