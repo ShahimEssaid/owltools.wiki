@@ -8,7 +8,7 @@ OWLTools will provide a variety of means of visualizing ontologies or portions o
 
 Code kindly provided by Tony Sawford of QuickGO
 
- - [owltools.gfx](http://owltools.googlecode.com/svn/trunk/docs/api/owltools/gfx/package-summary.html)
+ - [owltools.gfx](http://owlcollab.github.io/owltools/api/owltools/gfx/package-summary.html)
 
 EXAMPLES TO FOLLOW
 
@@ -22,4 +22,4 @@ TODO
 
 # API Docs
 
-* [owltools.gfx](http://owltools.googlecode.com/svn/trunk/docs/api/owltools/gfx/package-summary.html)
+* [owltools.gfx](http://owlcollab.github.io/owltools/api/owltools/gfx/package-summary.html)
