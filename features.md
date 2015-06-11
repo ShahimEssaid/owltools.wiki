@@ -16,15 +16,15 @@ Although OWLTools wraps the OWLAPI, many of the ontologies currently being used 
 
 See for example:
 
- - [OWLGraphWrapper.getSubsets()](http://owlcollab.github.io/owltools/api/owltools/graph/OWLGraphWrapper.html#getSubset%28org.semanticweb.owlapi.model.OWLObject%29)
+ - [OWLGraphWrapper.getSubsets()](http://owlcollab.github.io/owltools/api/owltools/graph/OWLGraphWrapper.html)
 
-All obo files are parsed using oboformat.jar, which is distributed with this project, but is also a separate standalone project:
+All obo files are parsed using the OWL-API
 
- - [## Graph Reachability Queries
+ - Graph Reachability Queries
 
 OWLtools provides a fast way to perform graph operations the respect the semantics of the underlying OWL. For example, what classes are reachable from "heart valve", and what is the relationship?
 
- - [http://owlcollab.github.io/owltools/api/owltools/graph/package-summary.html owltools.graph](http://code.google.com/p/oboformat])
+ - [owltools.graph] (http://owlcollab.github.io/owltools/api/owltools/graph/package-summary.html)
 
 Examples:
 
