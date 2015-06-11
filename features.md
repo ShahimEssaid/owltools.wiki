@@ -53,7 +53,7 @@ See WebServices
 
 ## Ontology Release Manager
 
-The [[Oort Intro|Obo Ontology Release Tool]] is built on top of OWLTools
+The [Obo Ontology Release Tool](Oort-Intro) is built on top of OWLTools
 
 ## Advanced Command Line Capabilities
 
