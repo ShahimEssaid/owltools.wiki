@@ -27,22 +27,25 @@ The application is organized into three tabs (Input/Output, Advanced, Logs) and 
 [After selecting the input ontology file, pressing this button will start the release process. The view will switch to the *Logs*-tab. When the release process manager is finished a message box will appear.
 
 ## *Input/Output* Options Tab
+![](http://owlcollab.github.io/owltools/docs/ontologyrelease/images/oort-main-screen.jpg)
 
 This tab represents the minimal number of information required to run the release manager.
 
   - Input ontology file
-    The ontology to release. This is tested for OBO ontology files, but it also accepts OWL files. However the OWL files are required to be compatible with the [http://berkeleybop.org/~cjm/obo2owl/obo-syntax.html OBO2OWL conversion](http://owlcollab.github.io/owltools/docs/ontologyrelease/images/oort-main-screen.jpg]) standard.
-    Be sure that the input obo file
+    The ontology to release. This is tested for OBO ontology files, but it also accepts OWL files. However the OWL files are required to be compatible with the [OBO2OWL conversion](http://berkeleybop.org/~cjm/obo2owl/obo-syntax.html) standard. Be sure that the input obo file
     - has format-version: 1.2 or higher
     - has an **ontology:** tag with a value that is the same as the ID-space in lowercase (e.g. cl, go)
 
   - Output folder
     The folder in which the release manager will create the various ontology files and sub-folders.
+
+
    
 ## **Advanced** Options Tab
 
 This tab contains advanced features and is configured with default values which are reasonable for the main use case.
 
+![](http://owlcollab.github.io/owltools/docs/ontologyrelease/images/oort-advanced-tab.jpg)
 [Note that the list of options grows with each Oort release. The screenshot above shows only a subset. For a full description of all options.]
 
 The core options are described below:
@@ -65,6 +68,7 @@ The core options are described below:
 
  - Reasoner (default: HermiT)
    - HermiT
+   - ELK
    - Pellet
    - JCel
 
@@ -78,8 +82,7 @@ The *Logs*-tab contains the logged information of the release manager during the
 
 On completion you will see something like this:
 
-[http://owlcollab.github.io/owltools/docs/ontologyrelease/images/oort-finished.jpg](http://owlcollab.github.io/owltools/docs/ontologyrelease/images/oort-advanced-tab.jpg])
-
+![](http://owlcollab.github.io/owltools/docs/ontologyrelease/images/oort-finished.jpg)
 
 ## Output Files Created
 
@@ -93,7 +96,7 @@ If the default options are selected, the tool will produce 6 fixes - 3 versions 
 
 Your release directory will look something like this:
 
-[The non-classified file should correspond to the input file. This is prior to reasoning, i.e. it is minimally asserted.
+[The non-classified file should correspond to the input file. This is prior to reasoning, i.e. it is minimally asserted.]
 
 The main file will include non-redundant additional assertions inferred by the reasoner. Obo format consumers can use this file to perform basic graph traversal operations, as the is_a and relationships should be complete. 
 
@@ -101,8 +104,8 @@ The simple file should have all imports and references to external ontologies st
 
 You can now set up PURLs to point to these, following the guidelines laid out in the OBO Foundry ID Policy document [http://obofoundry.org/id-policy.html|ID Policy Document](http://owlcollab.github.io/owltools/docs/ontologyrelease/images/oort-directory-layout.jpg]).
 
- - [- [http://purl.obolibrary.org/obo/cl.obo](http://purl.obolibrary.org/obo/cl.owl])
- - [- [http://purl.obolibrary.org/obo/cl-simple.obo](http://purl.obolibrary.org/obo/cl-simple.owl])
+ - [http://purl.obolibrary.org/obo/cl.obo](http://purl.obolibrary.org/obo/cl.owl])
+ - [http://purl.obolibrary.org/obo/cl-simple.obo](http://purl.obolibrary.org/obo/cl-simple.owl])
 
 ## Future Extensions
 
