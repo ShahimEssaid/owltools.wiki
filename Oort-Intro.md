@@ -26,7 +26,7 @@ Oort will also optionally perform MIREOT-like procedures to create a merged onto
 
 # OBO and OWL interconversion
 
-The official [org.oboformat](http://oboformat.googlecode.com) converter is used.
+The official *org.oboformat* converter as part of the [OWL-API](https://github.com/owlcs/owlapi) is used.
 
 # Publications and specifications
 
