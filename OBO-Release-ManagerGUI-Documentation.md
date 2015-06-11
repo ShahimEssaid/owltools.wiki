@@ -16,11 +16,9 @@ The tool also takes care of adding versioning metadata.
 
 In the future it will provide other tasks such as *modularization*
 
-[# Installation
+# Installation
 
-Installers for OS X, Windows and Unix can be downloaded from the [http://code.google.com/p/owltools OWLTools](http://owltools.googlecode.com/svn/trunk/docs/ontologyrelease/images/Oort.png]) downloads directory:
-
- - [A non-graphical command-line version is also available from the [http://code.google.com/p/owltools/source/checkout owltools subversion repository](http://code.google.com/p/owltools/downloads/list]). See [[Oort Command Line]] for details. This documentation refers to the graphical version
+TODO
 
 # Documentation
 
@@ -33,7 +31,7 @@ The application is organized into three tabs (Input/Output, Advanced, Logs) and 
 This tab represents the minimal number of information required to run the release manager.
 
   - Input ontology file
-    The ontology to release. This is tested for OBO ontology files, but it also accepts OWL files. However the OWL files are required to be compatible with the [http://berkeleybop.org/~cjm/obo2owl/obo-syntax.html OBO2OWL conversion](http://owltools.googlecode.com/svn/trunk/docs/ontologyrelease/images/oort-main-screen.jpg]) standard.
+    The ontology to release. This is tested for OBO ontology files, but it also accepts OWL files. However the OWL files are required to be compatible with the [http://berkeleybop.org/~cjm/obo2owl/obo-syntax.html OBO2OWL conversion](http://owlcollab.github.io/owltools/docs/ontologyrelease/images/oort-main-screen.jpg]) standard.
     Be sure that the input obo file
     - has format-version: 1.2 or higher
     - has an **ontology:** tag with a value that is the same as the ID-space in lowercase (e.g. cl, go)
@@ -45,7 +43,7 @@ This tab represents the minimal number of information required to run the releas
 
 This tab contains advanced features and is configured with default values which are reasonable for the main use case.
 
-[Note that the list of options grows with each Oort release. The screenshot above shows only a subset. For a full description of all options, see a011c81a7cd8c1fc1b33a04119d5d82f.
+[Note that the list of options grows with each Oort release. The screenshot above shows only a subset. For a full description of all options.]
 
 The core options are described below:
 
@@ -80,7 +78,7 @@ The *Logs*-tab contains the logged information of the release manager during the
 
 On completion you will see something like this:
 
-[http://owltools.googlecode.com/svn/trunk/docs/ontologyrelease/images/oort-finished.jpg](http://owltools.googlecode.com/svn/trunk/docs/ontologyrelease/images/oort-advanced-tab.jpg])
+[http://owlcollab.github.io/owltools/docs/ontologyrelease/images/oort-finished.jpg](http://owlcollab.github.io/owltools/docs/ontologyrelease/images/oort-advanced-tab.jpg])
 
 
 ## Output Files Created
@@ -101,7 +99,7 @@ The main file will include non-redundant additional assertions inferred by the r
 
 The simple file should have all imports and references to external ontologies stripped out. Many obo consumers will want this file. If the source ontology has no imports or MIREOTed terms, the simple file will be identical with the main file.
 
-You can now set up PURLs to point to these, following the guidelines laid out in the OBO Foundry ID Policy document [http://obofoundry.org/id-policy.html|ID Policy Document](http://owltools.googlecode.com/svn/trunk/docs/ontologyrelease/images/oort-directory-layout.jpg]).
+You can now set up PURLs to point to these, following the guidelines laid out in the OBO Foundry ID Policy document [http://obofoundry.org/id-policy.html|ID Policy Document](http://owlcollab.github.io/owltools/docs/ontologyrelease/images/oort-directory-layout.jpg]).
 
  - [- [http://purl.obolibrary.org/obo/cl.obo](http://purl.obolibrary.org/obo/cl.owl])
  - [- [http://purl.obolibrary.org/obo/cl-simple.obo](http://purl.obolibrary.org/obo/cl-simple.owl])
