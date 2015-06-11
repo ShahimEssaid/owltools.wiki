@@ -3,9 +3,9 @@ Welcome to the owltools wiki!
 The API-Javadoc can be found here: http://owlcollab.github.io/owltools/api/
 
 #OWLTools
- - [Introduction](OWLToolsIntro)
+ - [Introduction](OWLTools-Intro)
  - [Features](features)
- - [Installing OWLTools](InstallOWLTools)
+ - [Installing OWLTools](Install-OWLTools)
  - [Command line examples](Command-Line-Examples)
    - [Common Ancestors](Finding-Common-Ancestors)
    - [Using OPPL](UsingOPPL)
@@ -15,9 +15,9 @@ The API-Javadoc can be found here: http://owlcollab.github.io/owltools/api/
  - Misc
    - [Rhino (javascript) client](OWLRhino)
    - [Ontology Visualization](Visualization)
-   - [Import Chain Mirroring](Import Chain Mirroring)
- - [Applications using OWLTools](OWLToolsApplications)
- - [Mailing list and help](OWLToolsMailList)
+   - [Import Chain Mirroring](Import-Chain-Mirroring)
+ - [Applications using OWLTools](OWLTools-Applications)
+ - [Mailing list and help](OWLTools-Mail-List)
 
 #OORT
  - [Introduction to Oort](Oort-Intro)
