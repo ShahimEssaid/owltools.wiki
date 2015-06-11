@@ -8,7 +8,6 @@ OORT
  - [GUI Documentation](OBO-Release-ManagerGUI-Documentation)
  - [Command Line Usage](Oort-Command-Line)
  - [Configuration Options](Oort-Options)
- - [Oort Debugging](Oort-Debugging)
  - [Working with Multiple Ontologies](Oort-Multiple-Ontologies)
  - [Javadoc](http://owlcollab.github.io/owltools/api/owltools/ontologyrelease/package-summary.html)
  - [Mailing list and help](Oort-Mail-List)
