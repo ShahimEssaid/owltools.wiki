@@ -30,7 +30,7 @@ owltools COMMAND OPTION -h
 
 ORDER IS IMPORTANT! Command line options are processed in order. This is quite unusual, but it allows for powerful sequential chaining of commands.
 
-A detailed understanding of the OWLTools model is not required. However, some understanding of the central OWLGraphWrapper class helps. An instance of this class holds a pointer to a single **source** OWLOntology and zero to main **support** OWLOntologies. Each OWLOntology can itself wrap multiple OWL ontologies via an imports closure. However, support ontologies are not formally connected in any way.
+A detailed understanding of the OWLTools model is not required. However, some understanding of the central OWLGraphWrapper class helps. An instance of this class holds a pointer to a single **source** OWLOntology and zero to many **support** OWLOntologies. Each OWLOntology can itself wrap multiple OWL ontologies via an imports closure. However, support ontologies are not formally connected in any way.
 
 When the command line is processed, if an argument is not recognized as a command, then it is treated as an ontology. The first ontology encountered is loaded as the **source** ontology. Subsequent ones are added to the list of **support** ontologies. These can be mashed and merged via various commands.
 
