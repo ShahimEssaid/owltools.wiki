@@ -22,7 +22,7 @@ All obo files are parsed using the OWL-API
 
  - Graph Reachability Queries
 
-OWLtools provides a fast way to perform graph operations the respect the semantics of the underlying OWL. For example, what classes are reachable from "heart valve", and what is the relationship?
+OWLtools provides a fast way to perform graph operations that respect the semantics of the underlying OWL. For example, what classes are reachable from "heart valve", and what is the relationship?
 
  - [owltools.graph] (http://owlcollab.github.io/owltools/api/owltools/graph/package-summary.html)
 
