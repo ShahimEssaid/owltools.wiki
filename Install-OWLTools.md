@@ -25,7 +25,7 @@ Change into the owltools directory and type the following:
 
 ```
 cd owltools/OWLTools-Parent
-mvn clean package
+mvn clean install
 ```
 
 This will trigger a complete maven build of all OWLTools projects and generate the required jars for execution. For more details on maven see [Maven How To](https://github.com/owlcollab/owltools/wiki/Maven-How-To).
@@ -33,7 +33,7 @@ This will trigger a complete maven build of all OWLTools projects and generate t
 A faster Maven build can be performed by skipping the Maven tests, and skipping the generation of Javadoc and source attachments. This type of build is useful after a successful initial installation to keep up with Git changes without doing a full build as described above. The command for this type of build is:
 
 ```
-mvn -DskipTests=true -Dmaven.javadoc.skip=true -Dsource.skip=true clean package
+mvn -DskipTests=true -Dmaven.javadoc.skip=true -Dsource.skip=true clean install
 ```
 
 You should now be able to run the wrapper script in the bin directory. For help:
