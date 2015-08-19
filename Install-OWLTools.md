@@ -13,7 +13,7 @@ There are two options to install the command-line version of OWLTools:
 
 ## Building from Source
 
-See also: [README.txt](https://raw.githubusercontent.com/owlcollab/owltools/master/README.txt)
+See also: [README.md](https://raw.githubusercontent.com/owlcollab/owltools/master/README.md)
 
 Requirements:
 
