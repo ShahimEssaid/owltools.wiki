@@ -10,7 +10,15 @@ Code kindly provided by Tony Sawford of QuickGO
 
  - [owltools.gfx](http://owlcollab.github.io/owltools/api/owltools/gfx/package-summary.html)
 
-EXAMPLES TO FOLLOW
+This can also be executed on the command line:
+
+```
+owltools envo.owl  -d -o mangrove.png -f png 'tropical mangrove'
+```
+
+Result:
+
+![screenshot](https://raw.githubusercontent.com/owlcollab/owltools/master/docs/images/quickgo-mangrove.png)
 
 ## GraphViz
 
