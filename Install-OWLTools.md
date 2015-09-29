@@ -24,6 +24,7 @@ The command line version should be obtained from the Github repository of this s
 Change into the owltools directory and type the following:
 
 ```
+https://github.com/owlcollab/owltools/issues/139
 cd owltools/OWLTools-Parent
 mvn clean install
 ```
