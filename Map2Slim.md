@@ -15,6 +15,14 @@ http://geneontology.org/page/go-annotation-file-formats
 
 GO is a Directed Acyclic Graph (DAG), not a tree. This means that there is often more than one path from a GO term up to the root Gene_Ontology node; the path may intersect multiple terms in the slim ontology - which means that one annotation can map to multiple slim terms!
 
+GO also uses multiple relations (object properties) and depending on which GO file you use with map2slim different relations will be considered for slimming purposes. We recommend the [go-basic](http://purl.obolibrary.org/obo/go/go-basic.obo) version of the ontology be used, which contains:
+* subClassOf (is a)
+* part of
+* regulates (+ positively and negatively regulates)
+
+You can also use the [full version of GO](http://purl.obolibrary.org/obo/go.owl) and filter those relationships you do not want to consider.
+
+# Example
 
 In a hypothetical example, blue circles show terms in the GO slim and yellow circles show terms in the full ontology. The full ontology subsumes the slim, so the blue terms are also in the ontology.
 
