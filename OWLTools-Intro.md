@@ -1,4 +1,4 @@
-# intro
+# Intro
 
 OWLTools (aka OWL2LS - OWL2 Life Sciences) is convenience java API on top of the OWL API. It provides many including:
  - convenience methods for OBO-like properties such as synonyms, textual definitions, obsolete, replaced_by
