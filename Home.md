@@ -2,7 +2,7 @@ Welcome to the owltools wiki!
 
 The API-Javadoc can be found here: http://owlcollab.github.io/owltools/api/
 
-#OWLTools
+# OWLTools
  - [Introduction](OWLTools-Intro)
  - [Features](features)
  - [Installing OWLTools](Install-OWLTools)
@@ -19,7 +19,7 @@ The API-Javadoc can be found here: http://owlcollab.github.io/owltools/api/
  - [Applications using OWLTools](OWLTools-Applications)
  - [Mailing list and help](OWLTools-Mail-List)
 
-#Obo-Ontology-Release-Tool (OORT)
+# Obo-Ontology-Release-Tool (OORT)
  - [Introduction to Oort](Oort-Intro)
  - [Downloads and installation](Oort-Downloads)
  - [GUI Documentation](OBO-Release-ManagerGUI-Documentation)
